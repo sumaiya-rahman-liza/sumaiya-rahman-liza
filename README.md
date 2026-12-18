@@ -1,6 +1,6 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B1B17,40:4E342E,75:8B5E3C,100:C68B59&height=250&section=header&text=Sumaiya%20Rahman%20Liza&fontSize=52&fontColor=FFF8F0&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Automation%20%E2%80%A2%20Computer%20Vision&descAlignY=56&descSize=20&descColor=F3E5D8" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2B1B17,55:4E342E,100:8B5E3C&height=200&section=header&text=Sumaiya%20Rahman%20Liza&fontSize=50&fontColor=FFF8F0&animation=fadeIn&fontAlignY=42&desc=AI%20Engineer%20%E2%80%A2%20Automation%20%E2%80%A2%20Computer%20Vision&descAlignY=66&descSize=20&descColor=D7B899" width="100%"/>
 </p>
 
 <p align="center">
@@ -73,7 +73,7 @@ flowchart LR
   <img src="https://img.shields.io/badge/%E2%9A%99%EF%B8%8F%20AUTOMATED%20REPORT%20PIPELINES--5-C68B59?style=for-the-badge" />
   <img src="https://img.shields.io/badge/%F0%9F%A4%96%20AI%20AGENTS--4-3E2723?style=for-the-badge" />
   <img src="https://img.shields.io/badge/%F0%9F%91%81%EF%B8%8F%20COMPUTER%20VISION%20SYSTEMS--3-6F4E37?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/%F0%9F%93%8A%20BI%20DECISION%20POINTS--28-D7B899?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/%F0%9F%8F%AD%20GROUP%20COMPANIES%20SERVED--4-D7B899?style=for-the-badge" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3E2723,50:C68B59,100:3E2723&height=3" width="100%" />
@@ -178,7 +178,8 @@ Marketing activity, seminar, asset and budget management for A1 Polymer and sist
 </tr>
 </table>
 
-## 🤖 Featured Work · Upstra Internship
+<details>
+<summary><h2>🤖 Featured Work · Upstra Internship <sub>(click to expand)</sub></h2></summary>
 
 <table>
 <tr>
@@ -249,7 +250,10 @@ Automated WhatsApp messaging and AI replies driven by Google Sheets.
 </tr>
 </table>
 
-## 🔬 Research
+</details>
+
+<details>
+<summary><h2>🔬 Research & Thesis <sub>(click to expand)</sub></h2></summary>
 
 <table>
 <tr>
@@ -298,6 +302,8 @@ Stochastic deep-learning model for imbalanced panic-disorder detection.
 </tr>
 </table>
 
+</details>
+
 <p align="center">
   <a href="https://github.com/lizarahmanagi/projects"><img src="https://img.shields.io/badge/📂_EXPLORE_ALL_37_PROJECTS-C68B59?style=for-the-badge&labelColor=3E2723" /></a>
 </p>
@@ -328,19 +334,7 @@ Stochastic deep-learning model for imbalanced panic-disorder detection.
 - 🚗 Created **Bangladesh's first auto-rickshaw & van dataset** for computer vision
 - 🎖️ Member, **IEEE Student Branch** · Volunteer, **SEU Research Club** · Technical event organiser
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3E2723,50:C68B59,100:3E2723&height=3" width="100%" />
-
-## 📊 GitHub Pulse
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lizarahmanagi&show_icons=true&bg_color=FFF8F0&title_color=C68B59&icon_color=8B5E3C&text_color=4E342E&ring_color=3E2723&hide_border=true&border_radius=12" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lizarahmanagi&layout=compact&bg_color=FFF8F0&title_color=C68B59&icon_color=8B5E3C&text_color=4E342E&ring_color=3E2723&hide_border=true&border_radius=12" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=lizarahmanagi&background=FFF8F0&ring=C68B59&fire=6F4E37&currStreakLabel=8B5E3C&sideLabels=8B5E3C&currStreakNum=3E2723&sideNums=3E2723&dates=8B6F5A&stroke=3E2723&hide_border=true&border_radius=12" />
-</p>
-
 <!-- ============ FOOTER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C68B59,50:6F4E37,100:3E2723&height=130&section=footer&text=Let%E2%80%99s%20automate%20something%20great%20%E2%98%95&fontSize=22&fontColor=FFF8F0&fontAlignY=72" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5E3C,45:4E342E,100:2B1B17&height=90&section=footer&text=Let%E2%80%99s%20automate%20something%20great%20%E2%98%95&fontSize=22&fontColor=FFF8F0&fontAlignY=55" width="100%"/>
 </p>
