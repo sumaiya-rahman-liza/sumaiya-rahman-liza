@@ -51,9 +51,4 @@
 
 > Most of my work is company or academic code and stays private. Each project page explains what it does, the tech used and my role.
 
-### 📫 Connect
-<!-- TODO: replace with your links -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
-
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=lizarahmanagi&show_icons=true&count_private=true&hide_border=true" height="150"/></p>
