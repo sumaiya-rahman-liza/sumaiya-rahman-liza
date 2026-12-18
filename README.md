@@ -1,22 +1,22 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00D9F5,100:7B2FF7&height=250&section=header&text=Sumaiya%20Rahman%20Liza&fontSize=52&fontColor=0D1117&animation=twinkling&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Automation%20%E2%80%A2%20Computer%20Vision&descAlignY=56&descSize=20" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3E2723,50:6F4E37,100:C68B59&height=250&section=header&text=Sumaiya%20Rahman%20Liza&fontSize=52&fontColor=FFF8F0&animation=twinkling&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Automation%20%E2%80%A2%20Computer%20Vision&descAlignY=56&descSize=20&descColor=F3E5D8" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/lizarahmanagi"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=700&color=00F5A0&center=true&vCenter=true&multiline=false&width=720&lines=AI%20Engineer%20%40%20Anwar%20Group%20of%20Industries;I%20automate%20the%20boring%20stuff%20%E2%9A%99%EF%B8%8F;LLM%20Agents%20%C2%B7%20n8n%20%C2%B7%20Intelligent%20Reporting;Computer%20Vision%20%C2%B7%20People%20Counting%20%C2%B7%20Face%20Recognition;5%20IEEE%20/%20Springer%20Publications" alt="Typing intro" /></a>
+  <a href="https://github.com/lizarahmanagi"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=700&color=8B5E3C&center=true&vCenter=true&multiline=false&width=720&lines=AI%20Engineer%20%40%20Anwar%20Group%20of%20Industries;Coffee%20in%2C%20automation%20out%20%E2%98%95;LLM%20Agents%20%C2%B7%20n8n%20%C2%B7%20Intelligent%20Reporting;Computer%20Vision%20%C2%B7%20People%20Counting%20%C2%B7%20Face%20Recognition;5%20IEEE%20/%20Springer%20Publications" alt="Typing intro" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lizarahmanagi&label=PROFILE%20VIEWS&color=7B2FF7&style=for-the-badge" />
-  <a href="https://github.com/lizarahmanagi/projects"><img src="https://img.shields.io/badge/PROJECTS--37-00D9F5?style=for-the-badge&logo=github&logoColor=black" /></a>
-  <img src="https://img.shields.io/badge/PAPERS--5%20IEEE%20/%20SPRINGER-FF4FD8?style=for-the-badge&logo=ieee&logoColor=white" />
-  <img src="https://img.shields.io/badge/LOCATION--DHAKA%2C%20BD-00F5A0?style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=lizarahmanagi&label=PROFILE%20VIEWS&color=6F4E37&style=for-the-badge" />
+  <a href="https://github.com/lizarahmanagi/projects"><img src="https://img.shields.io/badge/PROJECTS--37-8B5E3C?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/PAPERS--5%20IEEE%20/%20SPRINGER-6F4E37?style=for-the-badge&logo=ieee&logoColor=white" />
+  <img src="https://img.shields.io/badge/LOCATION--DHAKA%2C%20BD-C68B59?style=for-the-badge" />
 </p>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3E2723,50:C68B59,100:3E2723&height=3" width="100%" />
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
+## ☕ About Me
 
 <table>
 <tr>
@@ -51,7 +51,7 @@ engineer:
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3E2723,50:C68B59,100:3E2723&height=3" width="100%" />
 
 ## ⚙️ How I Automate
 
@@ -63,20 +63,20 @@ flowchart LR
     D --> E["📊 Dashboards<br/>BI · KPIs"]:::out
     D --> F["📧 Reports<br/>Email · PDF"]:::out
     D --> G["🔔 Alerts<br/>WhatsApp · Telegram"]:::out
-    classDef src fill:#7B2FF7,stroke:#FF4FD8,color:#fff,stroke-width:2px
-    classDef proc fill:#0D1117,stroke:#00D9F5,color:#00D9F5,stroke-width:2px
-    classDef ai fill:#FF4FD8,stroke:#7B2FF7,color:#fff,stroke-width:2px
-    classDef out fill:#00F5A0,stroke:#00D9F5,color:#0D1117,stroke-width:2px
+    classDef src fill:#3E2723,stroke:#C68B59,color:#FFF8F0,stroke-width:2px
+    classDef proc fill:#FFF8F0,stroke:#8B5E3C,color:#3E2723,stroke-width:2px
+    classDef ai fill:#C68B59,stroke:#3E2723,color:#FFF8F0,stroke-width:2px
+    classDef out fill:#D7B899,stroke:#6F4E37,color:#3E2723,stroke-width:2px
 ```
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%9A%99%EF%B8%8F%20AUTOMATED%20REPORT%20PIPELINES--5-00F5A0?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/%F0%9F%A4%96%20AI%20AGENTS--4-7B2FF7?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/%F0%9F%91%81%EF%B8%8F%20COMPUTER%20VISION%20SYSTEMS--3-FF4FD8?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/%F0%9F%93%8A%20BI%20DECISION%20POINTS--28-FFB000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/%E2%9A%99%EF%B8%8F%20AUTOMATED%20REPORT%20PIPELINES--5-C68B59?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/%F0%9F%A4%96%20AI%20AGENTS--4-3E2723?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/%F0%9F%91%81%EF%B8%8F%20COMPUTER%20VISION%20SYSTEMS--3-6F4E37?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/%F0%9F%93%8A%20BI%20DECISION%20POINTS--28-D7B899?style=for-the-badge" />
 </p>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3E2723,50:C68B59,100:3E2723&height=3" width="100%" />
 
 ## 🛠️ Tech Arsenal
 
@@ -95,17 +95,17 @@ flowchart LR
   <img src="https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=for-the-badge" /> <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" /> <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" /> <img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white" />
 </p>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3E2723,50:C68B59,100:3E2723&height=3" width="100%" />
 
 ## 🧭 Journey
 
 | | Role | When | What I did |
 |:-:|---|:-:|---|
-| ⚡ | **AI Engineer** · Anwar Group of Industries | <img src="https://img.shields.io/badge/Aug%202026%20%E2%80%93%20Present-00F5A0?style=flat-square" /> | BI decision platforms, LLM intelligence briefings, inventory & marketing systems, report automation |
-| 🤖 | **AI Intern** · Upstra Communications | <img src="https://img.shields.io/badge/Jan%20%E2%80%93%20Aug%202026-00D9F5?style=flat-square" /> | Retail people counting (YOLO + TensorRT), smart door lock, face matching, n8n / LLM agents |
-| 🎓 | **B.Sc. CSE** · Southeast University | <img src="https://img.shields.io/badge/2022%20%E2%80%93%202026-7B2FF7?style=flat-square" /> | 5 publications · thesis on big-data clustering |
+| ⚡ | **AI Engineer** · Anwar Group of Industries | <img src="https://img.shields.io/badge/Aug%202026%20%E2%80%93%20Present-C68B59?style=flat-square" /> | BI decision platforms, LLM intelligence briefings, inventory & marketing systems, report automation |
+| 🤖 | **AI Intern** · Upstra Communications | <img src="https://img.shields.io/badge/Jan%20%E2%80%93%20Aug%202026-8B5E3C?style=flat-square" /> | Retail people counting (YOLO + TensorRT), smart door lock, face matching, n8n / LLM agents |
+| 🎓 | **B.Sc. CSE** · Southeast University | <img src="https://img.shields.io/badge/2022%20%E2%80%93%202026-3E2723?style=flat-square" /> | 5 publications · thesis on big-data clustering |
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3E2723,50:C68B59,100:3E2723&height=3" width="100%" />
 
 ## 🚀 Featured Work · Anwar Group
 
@@ -114,7 +114,7 @@ flowchart LR
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/lizarahmanagi/projects/blob/main/projects/acsl-intelligence-board/README.md">ACSL Intelligence Board</a></h3>
-<img src="https://img.shields.io/badge/%F0%9F%93%85%20Nov%20%E2%80%93%20Dec%202026-00A86B?style=flat" />
+<img src="https://img.shields.io/badge/%F0%9F%93%85%20Nov%20%E2%80%93%20Dec%202026-6F4E37?style=flat" />
 
 Decision-support platform for marketing, tertiary sales and demand generation at Anwar Cement Sheet.
 
@@ -124,7 +124,7 @@ Decision-support platform for marketing, tertiary sales and demand generation at
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/lizarahmanagi/projects/blob/main/projects/stock-management-system/README.md">Stock Management System</a></h3>
-<img src="https://img.shields.io/badge/%F0%9F%93%85%20Sep%20%E2%80%93%20Dec%202026-00A86B?style=flat" />
+<img src="https://img.shields.io/badge/%F0%9F%93%85%20Sep%20%E2%80%93%20Dec%202026-6F4E37?style=flat" />
 
 Multi-role inventory system connecting head office, factories and depots.
 
@@ -136,7 +136,7 @@ Multi-role inventory system connecting head office, factories and depots.
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/lizarahmanagi/projects/blob/main/projects/aopl-sales-report/README.md">Weekly Sales Performance Report</a></h3>
-<img src="https://img.shields.io/badge/%F0%9F%93%85%20Nov%202026-00A86B?style=flat" />
+<img src="https://img.shields.io/badge/%F0%9F%93%85%20Nov%202026-6F4E37?style=flat" />
 
 Automated weekly management email that scores every region, area and salesperson against target-to-date.
 
@@ -146,7 +146,7 @@ Automated weekly management email that scores every region, area and salesperson
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/lizarahmanagi/projects/blob/main/projects/anwar-vessel-intelligence/README.md">Osiris — Port Vessel Intelligence</a></h3>
-<img src="https://img.shields.io/badge/%F0%9F%93%85%20Oct%202026-00A86B?style=flat" />
+<img src="https://img.shields.io/badge/%F0%9F%93%85%20Oct%202026-6F4E37?style=flat" />
 
 Turns Chittagong Port vessel line-up PDFs into a daily business-intelligence report.
 
@@ -158,7 +158,7 @@ Turns Chittagong Port vessel line-up PDFs into a daily business-intelligence rep
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/lizarahmanagi/projects/blob/main/projects/international-business-intelligence/README.md">International Business Intelligence Briefing</a></h3>
-<img src="https://img.shields.io/badge/%F0%9F%93%85%20Oct%202026-00A86B?style=flat" />
+<img src="https://img.shields.io/badge/%F0%9F%93%85%20Oct%202026-6F4E37?style=flat" />
 
 Daily geopolitical and market-impact briefing for group leadership.
 
@@ -168,7 +168,7 @@ Daily geopolitical and market-impact briefing for group leadership.
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/lizarahmanagi/projects/blob/main/projects/marketing-seminar-management/README.md">Marketing & Seminar Management System</a></h3>
-<img src="https://img.shields.io/badge/%F0%9F%93%85%20Sep%20%E2%80%93%20Nov%202026-00A86B?style=flat" />
+<img src="https://img.shields.io/badge/%F0%9F%93%85%20Sep%20%E2%80%93%20Nov%202026-6F4E37?style=flat" />
 
 Marketing activity, seminar, asset and budget management for A1 Polymer and sister companies.
 
@@ -185,7 +185,7 @@ Marketing activity, seminar, asset and budget management for A1 Polymer and sist
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/lizarahmanagi/projects/blob/main/projects/retail-people-counting/README.md">Retail People Counting & Queue Analytics</a></h3>
-<img src="https://img.shields.io/badge/%F0%9F%93%85%20Jul%20%E2%80%93%20Aug%202026-0097A7?style=flat" />
+<img src="https://img.shields.io/badge/%F0%9F%93%85%20Jul%20%E2%80%93%20Aug%202026-8B5E3C?style=flat" />
 
 Real-time computer-vision analytics on live store cameras for a major retail chain.
 
@@ -195,7 +195,7 @@ Real-time computer-vision analytics on live store cameras for a major retail cha
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/lizarahmanagi/projects/blob/main/projects/smart-door-lock-security/README.md">Smart Door Lock & Security System</a></h3>
-<img src="https://img.shields.io/badge/%F0%9F%93%85%20Aug%202026-0097A7?style=flat" />
+<img src="https://img.shields.io/badge/%F0%9F%93%85%20Aug%202026-8B5E3C?style=flat" />
 
 Telegram-controlled door access with hardware integration, video alerts and audit logging.
 
@@ -207,7 +207,7 @@ Telegram-controlled door access with hardware integration, video alerts and audi
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/lizarahmanagi/projects/blob/main/projects/face-matching/README.md">Face Matching — Employee Photo ↔ National ID Verification</a></h3>
-<img src="https://img.shields.io/badge/%F0%9F%93%85%20Mar%202026-0097A7?style=flat" />
+<img src="https://img.shields.io/badge/%F0%9F%93%85%20Mar%202026-8B5E3C?style=flat" />
 
 Verifies that an employee's photo matches the face on their national ID card.
 
@@ -217,7 +217,7 @@ Verifies that an employee's photo matches the face on their national ID card.
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/lizarahmanagi/projects/blob/main/projects/jarvis-personal-assistant/README.md">Jarvis — Personal AI Assistant</a></h3>
-<img src="https://img.shields.io/badge/%F0%9F%93%85%20Feb%20%E2%80%93%20Jul%202026-0097A7?style=flat" />
+<img src="https://img.shields.io/badge/%F0%9F%93%85%20Feb%20%E2%80%93%20Jul%202026-8B5E3C?style=flat" />
 
 Autonomous assistant for scheduling, real-time questions and system automation.
 
@@ -229,7 +229,7 @@ Autonomous assistant for scheduling, real-time questions and system automation.
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/lizarahmanagi/projects/blob/main/projects/mgi-order-resort-booking-agents/README.md">MGI Order Agent & Resort Booking Agent</a></h3>
-<img src="https://img.shields.io/badge/%F0%9F%93%85%20Feb%20%E2%80%93%20Jul%202026-0097A7?style=flat" />
+<img src="https://img.shields.io/badge/%F0%9F%93%85%20Feb%20%E2%80%93%20Jul%202026-8B5E3C?style=flat" />
 
 Enterprise AI agents for supply-chain ordering and resort reservations.
 
@@ -239,7 +239,7 @@ Enterprise AI agents for supply-chain ordering and resort reservations.
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/lizarahmanagi/projects/blob/main/projects/whatsapp-ai-agent/README.md">WhatsApp AI Agent (n8n)</a></h3>
-<img src="https://img.shields.io/badge/%F0%9F%93%85%20Jul%202026-0097A7?style=flat" />
+<img src="https://img.shields.io/badge/%F0%9F%93%85%20Jul%202026-8B5E3C?style=flat" />
 
 Automated WhatsApp messaging and AI replies driven by Google Sheets.
 
@@ -256,7 +256,7 @@ Automated WhatsApp messaging and AI replies driven by Google Sheets.
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/lizarahmanagi/projects/blob/main/projects/big-data-clustering-thesis/README.md">B.Sc. Thesis — Evaluating Clustering Algorithms on Big Data</a></h3>
-<img src="https://img.shields.io/badge/%F0%9F%93%85%20May%20%E2%80%93%20Dec%202026-7B2FF7?style=flat" />
+<img src="https://img.shields.io/badge/%F0%9F%93%85%20May%20%E2%80%93%20Dec%202026-A47551?style=flat" />
 
 Undergraduate thesis comparing and improving clustering methods for large datasets.
 
@@ -266,7 +266,7 @@ Undergraduate thesis comparing and improving clustering methods for large datase
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/lizarahmanagi/projects/blob/main/projects/anemia-detection-ensemble-xai/README.md">Anemia Detection with Ensemble Learning & Explainable AI</a></h3>
-<img src="https://img.shields.io/badge/%F0%9F%93%85%20Feb%20%E2%80%93%20Jun%202025-7B2FF7?style=flat" />
+<img src="https://img.shields.io/badge/%F0%9F%93%85%20Feb%20%E2%80%93%20Jun%202025-A47551?style=flat" />
 
 Research pipeline for early anemia detection. Published at IEEE QPAIN 2025 and IEEE ICCCNT 2025.
 
@@ -278,7 +278,7 @@ Research pipeline for early anemia detection. Published at IEEE QPAIN 2025 and I
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/lizarahmanagi/projects/blob/main/projects/prostate-cancer-prediction/README.md">Prostate Cancer Prediction with Ensemble & XAI</a></h3>
-<img src="https://img.shields.io/badge/%F0%9F%93%85%20Jul%20%E2%80%93%20Nov%202025-7B2FF7?style=flat" />
+<img src="https://img.shields.io/badge/%F0%9F%93%85%20Jul%20%E2%80%93%20Nov%202025-A47551?style=flat" />
 
 Ensemble and explainable-AI prediction of prostate cancer. Published at RAAICON 2025.
 
@@ -288,7 +288,7 @@ Ensemble and explainable-AI prediction of prostate cancer. Published at RAAICON 
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/lizarahmanagi/projects/blob/main/projects/panic-net/README.md">Panic-Net — Deep Learning for Panic Disorder Detection (ongoing)</a></h3>
-<img src="https://img.shields.io/badge/%F0%9F%93%85%20Mar%20%E2%80%93%20Nov%202026-7B2FF7?style=flat" />
+<img src="https://img.shields.io/badge/%F0%9F%93%85%20Mar%20%E2%80%93%20Nov%202026-A47551?style=flat" />
 
 Stochastic deep-learning model for imbalanced panic-disorder detection.
 
@@ -299,12 +299,12 @@ Stochastic deep-learning model for imbalanced panic-disorder detection.
 </table>
 
 <p align="center">
-  <a href="https://github.com/lizarahmanagi/projects"><img src="https://img.shields.io/badge/📂_EXPLORE_ALL_37_PROJECTS-00F5A0?style=for-the-badge&labelColor=0D1117" /></a>
+  <a href="https://github.com/lizarahmanagi/projects"><img src="https://img.shields.io/badge/📂_EXPLORE_ALL_37_PROJECTS-C68B59?style=for-the-badge&labelColor=3E2723" /></a>
 </p>
 
 > 🔒 Most of my work is company or academic code and stays private. Every project page explains what it does, the tech used and my role.
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3E2723,50:C68B59,100:3E2723&height=3" width="100%" />
 
 ## 📄 Publications
 
@@ -313,7 +313,7 @@ Stochastic deep-learning model for imbalanced panic-disorder detection.
 | 1 | Early Detection of Anemia Using Ensemble ML Algorithms with Data Balancing | <img src="https://img.shields.io/badge/IEEE%20QPAIN%202025-00629B?style=flat-square&logo=ieee&logoColor=white" /> |
 | 2 | Enhancing Anemia Diagnosis with Ensemble Learning: Addressing Class Imbalance | <img src="https://img.shields.io/badge/IEEE%20ICCCNT%202025-00629B?style=flat-square&logo=ieee&logoColor=white" /> |
 | 3 | Random Forest with Z-score in Supervised ML | <img src="https://img.shields.io/badge/ISDS%202025%20%C2%B7%20Springer%20CCIS-EB1C24?style=flat-square&logo=springer&logoColor=white" /> |
-| 4 | Prostate Cancer Prediction Using Ensemble and XAI Methods | <img src="https://img.shields.io/badge/RAAICON%202025-7B2FF7?style=flat-square" /> |
+| 4 | Prostate Cancer Prediction Using Ensemble and XAI Methods | <img src="https://img.shields.io/badge/RAAICON%202025-3E2723?style=flat-square" /> |
 | 5 | Scalable K-Nearest Neighbors Classification for Mining Big Data | <img src="https://img.shields.io/badge/IEEE%20ICCIT%202025-00629B?style=flat-square&logo=ieee&logoColor=white" /> |
 
 ## 🏅 Certifications & Achievements
@@ -328,19 +328,19 @@ Stochastic deep-learning model for imbalanced panic-disorder detection.
 - 🚗 Created **Bangladesh's first auto-rickshaw & van dataset** for computer vision
 - 🎖️ Member, **IEEE Student Branch** · Volunteer, **SEU Research Club** · Technical event organiser
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3E2723,50:C68B59,100:3E2723&height=3" width="100%" />
 
 ## 📊 GitHub Pulse
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lizarahmanagi&show_icons=true&bg_color=0D1117&title_color=00F5A0&icon_color=00D9F5&text_color=c9d1d9&ring_color=7B2FF7&hide_border=true&border_radius=12" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lizarahmanagi&layout=compact&bg_color=0D1117&title_color=00F5A0&icon_color=00D9F5&text_color=c9d1d9&ring_color=7B2FF7&hide_border=true&border_radius=12" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lizarahmanagi&show_icons=true&bg_color=FFF8F0&title_color=C68B59&icon_color=8B5E3C&text_color=4E342E&ring_color=3E2723&hide_border=true&border_radius=12" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lizarahmanagi&layout=compact&bg_color=FFF8F0&title_color=C68B59&icon_color=8B5E3C&text_color=4E342E&ring_color=3E2723&hide_border=true&border_radius=12" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=lizarahmanagi&background=0D1117&ring=00F5A0&fire=FF4FD8&currStreakLabel=00D9F5&sideLabels=00D9F5&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=7B2FF7&hide_border=true&border_radius=12" />
+  <img src="https://streak-stats.demolab.com?user=lizarahmanagi&background=FFF8F0&ring=C68B59&fire=6F4E37&currStreakLabel=8B5E3C&sideLabels=8B5E3C&currStreakNum=3E2723&sideNums=3E2723&dates=8B6F5A&stroke=3E2723&hide_border=true&border_radius=12" />
 </p>
 
 <!-- ============ FOOTER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:00D9F5,100:00F5A0&height=130&section=footer&text=Let%E2%80%99s%20automate%20something%20great&fontSize=22&fontColor=0D1117&fontAlignY=72" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C68B59,50:6F4E37,100:3E2723&height=130&section=footer&text=Let%E2%80%99s%20automate%20something%20great%20%E2%98%95&fontSize=22&fontColor=FFF8F0&fontAlignY=72" width="100%"/>
 </p>
