@@ -40,10 +40,10 @@
 - **[B.Sc. Thesis — Evaluating Clustering Algorithms on Big Data](https://github.com/lizarahmanagi/projects/blob/main/projects/big-data-clustering-thesis/README.md)**: Undergraduate thesis comparing and improving clustering methods for large datasets.
 - **[Hybrid CNL-UNet for Kidney Disease Detection (ongoing)](https://github.com/lizarahmanagi/projects/blob/main/projects/hybrid-cnl-unet/README.md)**: Deep-learning framework for chronic kidney disease detection from medical images.
 - **[Panic-Net — Deep Learning for Panic Disorder Detection (ongoing)](https://github.com/lizarahmanagi/projects/blob/main/projects/panic-net/README.md)**: Stochastic deep-learning model for imbalanced panic-disorder detection.
+- **[Prostate Cancer Prediction with Ensemble & XAI](https://github.com/lizarahmanagi/projects/blob/main/projects/prostate-cancer-prediction/README.md)**: Ensemble and explainable-AI prediction of prostate cancer. Published at RAAICON 2025.
+- **[Anemia Detection with Ensemble Learning & Explainable AI](https://github.com/lizarahmanagi/projects/blob/main/projects/anemia-detection-ensemble-xai/README.md)**: Research pipeline for early anemia detection. Published at IEEE QPAIN 2025 and IEEE ICCCNT 2025.
 - **[Random Forest with Z-score Normalisation](https://github.com/lizarahmanagi/projects/blob/main/projects/random-forest-zscore/README.md)**: Improved Random Forest for robust classification and regression. Published in ISDS 2025, Springer CCIS.
 - **[Chronic Kidney Disease Prediction](https://github.com/lizarahmanagi/projects/blob/main/projects/kidney-disease-prediction/README.md)**: Machine-learning classification of chronic kidney disease from clinical records.
-- **[Anemia Detection with Ensemble Learning & Explainable AI](https://github.com/lizarahmanagi/projects/blob/main/projects/anemia-detection-ensemble-xai/README.md)**: Research pipeline for early anemia detection. Published at IEEE QPAIN 2025 and IEEE ICCCNT 2025.
-- **[Prostate Cancer Prediction with Ensemble & XAI](https://github.com/lizarahmanagi/projects/blob/main/projects/prostate-cancer-prediction/README.md)**: Ensemble and explainable-AI prediction of prostate cancer. Published at RAAICON 2025.
 - **[Bangladeshi Auto-rickshaw & Van Detection Dataset](https://github.com/lizarahmanagi/projects/blob/main/projects/auto-rickshaw-van-dataset/README.md)**: Bangladesh's first specialised image dataset of auto-rickshaws and vans for computer-vision training.
 
 ### 🎓 University highlights
