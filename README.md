@@ -334,6 +334,18 @@ Stochastic deep-learning model for imbalanced panic-disorder detection.
 - 🚗 Created **Bangladesh's first auto-rickshaw & van dataset** for computer vision
 - 🎖️ Member, **IEEE Student Branch** · Volunteer, **SEU Research Club** · Technical event organiser
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3E2723,50:C68B59,100:3E2723&height=3" width="100%" />
+
+## 🤝 Let’s Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sumaiya-rahman-liza-1b3a18397/"><img src="https://img.shields.io/badge/LinkedIn-Sumaiya_Rahman_Liza-6F4E37?style=for-the-badge&logo=linkedin&logoColor=FFF8F0&labelColor=3E2723" /></a>
+  <a href="https://github.com/lizarahmanagi"><img src="https://img.shields.io/badge/GitHub-lizarahmanagi-8B5E3C?style=for-the-badge&logo=github&logoColor=FFF8F0&labelColor=3E2723" /></a>
+  <a href="https://github.com/lizarahmanagi/projects"><img src="https://img.shields.io/badge/Portfolio-All_Projects-C68B59?style=for-the-badge&logo=bookstack&logoColor=FFF8F0&labelColor=3E2723" /></a>
+</p>
+
+<p align="center"><i>Open to conversations about AI automation, computer vision and research collaborations ☕</i></p>
+
 <!-- ============ FOOTER ============ -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5E3C,45:4E342E,100:2B1B17&height=90&section=footer&text=Let%E2%80%99s%20automate%20something%20great%20%E2%98%95&fontSize=22&fontColor=FFF8F0&fontAlignY=55" width="100%"/>
