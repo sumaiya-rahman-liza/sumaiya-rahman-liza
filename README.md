@@ -1,6 +1,6 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F5A0,50:00D9F5,100:7B2FF7&height=240&section=header&text=Sumaiya%20Rahman%20Liza&fontSize=50&fontColor=0D1117&animation=twinkling&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Automation%20%E2%80%A2%20Computer%20Vision&descAlignY=58&descSize=20&stroke=ffffff&strokeWidth=1" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00D9F5,100:7B2FF7&height=250&section=header&text=Sumaiya%20Rahman%20Liza&fontSize=52&fontColor=0D1117&animation=twinkling&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Automation%20%E2%80%A2%20Computer%20Vision&descAlignY=56&descSize=20" width="100%"/>
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
   <img src="https://komarev.com/ghpvc/?username=lizarahmanagi&label=PROFILE%20VIEWS&color=7B2FF7&style=for-the-badge" />
   <a href="https://github.com/lizarahmanagi/projects"><img src="https://img.shields.io/badge/PROJECTS--37-00D9F5?style=for-the-badge&logo=github&logoColor=black" /></a>
   <img src="https://img.shields.io/badge/PAPERS--5%20IEEE%20/%20SPRINGER-FF4FD8?style=for-the-badge&logo=ieee&logoColor=white" />
-  <img src="https://img.shields.io/badge/BASED%20IN--DHAKA%2C%20BD-00F5A0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LOCATION--DHAKA%2C%20BD-00F5A0?style=for-the-badge" />
 </p>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
