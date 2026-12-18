@@ -1,6 +1,6 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3E2723,50:6F4E37,100:C68B59&height=250&section=header&text=Sumaiya%20Rahman%20Liza&fontSize=52&fontColor=FFF8F0&animation=twinkling&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Automation%20%E2%80%A2%20Computer%20Vision&descAlignY=56&descSize=20&descColor=F3E5D8" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B1B17,40:4E342E,75:8B5E3C,100:C68B59&height=250&section=header&text=Sumaiya%20Rahman%20Liza&fontSize=52&fontColor=FFF8F0&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Automation%20%E2%80%A2%20Computer%20Vision&descAlignY=56&descSize=20&descColor=F3E5D8" width="100%"/>
 </p>
 
 <p align="center">
@@ -85,14 +85,14 @@ flowchart LR
 </p>
 <p align="center"><b>🧠 AI · ML · Computer Vision</b><br/>
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,anaconda&theme=dark" /><br/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" /> <img src="https://img.shields.io/badge/Vertex%20AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" /> <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangChain-C68B59?style=for-the-badge&logo=langchain&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/OpenAI-3E2723?style=for-the-badge&logo=openai&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Claude-6F4E37?style=for-the-badge&logo=anthropic&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Vertex%20AI-A47551?style=for-the-badge&logo=googlecloud&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/YOLOv8-C68B59?style=for-the-badge" />
 </p>
 <p align="center"><b>⚙️ Automation</b><br/>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" /> <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" /> <img src="https://img.shields.io/badge/Telegram%20Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /> <img src="https://img.shields.io/badge/WhatsApp%20API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /> <img src="https://img.shields.io/badge/Cron%20Jobs-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-3E2723?style=for-the-badge&logo=n8n&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Zapier-4E342E?style=for-the-badge&logo=zapier&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Telegram%20Bots-8B5E3C?style=for-the-badge&logo=telegram&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/WhatsApp%20API-6F4E37?style=for-the-badge&logo=whatsapp&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Cron%20Jobs-A47551?style=for-the-badge&logo=gnubash&logoColor=FFF8F0" />
 </p>
 <p align="center"><b>🗄️ Frameworks · Data · Cloud</b><br/>
   <img src="https://skillicons.dev/icons?i=fastapi,spring,react,angular,flutter,nodejs,mysql,postgres,mongodb,firebase,gcp,aws,docker,git,linux&theme=dark&perline=15" /><br/>
-  <img src="https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=for-the-badge" /> <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" /> <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" /> <img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft%20Fabric-C68B59?style=for-the-badge" /> <img src="https://img.shields.io/badge/Power%20BI-3E2723?style=for-the-badge&logo=powerbi&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/BigQuery-A47551?style=for-the-badge&logo=googlebigquery&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Looker-6F4E37?style=for-the-badge&logo=looker&logoColor=FFF8F0" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3E2723,50:C68B59,100:3E2723&height=3" width="100%" />
@@ -118,7 +118,7 @@ flowchart LR
 
 Decision-support platform for marketing, tertiary sales and demand generation at Anwar Cement Sheet.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat-square" /> <img src="https://img.shields.io/badge/Google%20Sheets%20API-34A853?style=flat-square&logo=googlesheets&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3E2723?style=flat-square&logo=python&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/React-8B5E3C?style=flat-square&logo=react&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Microsoft%20Fabric-C68B59?style=flat-square" /> <img src="https://img.shields.io/badge/Google%20Sheets%20API-4E342E?style=flat-square&logo=googlesheets&logoColor=FFF8F0" />
 
 </td>
 <td width="50%" valign="top">
@@ -128,7 +128,7 @@ Decision-support platform for marketing, tertiary sales and demand generation at
 
 Multi-role inventory system connecting head office, factories and depots.
 
-<img src="https://img.shields.io/badge/PHP%208-777BB4?style=flat-square&logo=php&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/Bootstrap%205-7952B3?style=flat-square&logo=bootstrap&logoColor=white" /> <img src="https://img.shields.io/badge/SheetJS-217346?style=flat-square" />
+<img src="https://img.shields.io/badge/PHP%208-6F4E37?style=flat-square&logo=php&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/MySQL-3E2723?style=flat-square&logo=mysql&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Bootstrap%205-C68B59?style=flat-square&logo=bootstrap&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/SheetJS-6F4E37?style=flat-square" />
 
 </td>
 </tr>
@@ -140,7 +140,7 @@ Multi-role inventory system connecting head office, factories and depots.
 
 Automated weekly management email that scores every region, area and salesperson against target-to-date.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Google%20Drive%20API-4285F4?style=flat-square&logo=googledrive&logoColor=white" /> <img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat-square" /> <img src="https://img.shields.io/badge/SMTP-EA4335?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-3E2723?style=flat-square&logo=python&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Google%20Drive%20API-4E342E?style=flat-square&logo=googledrive&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/REST%20APIs-C68B59?style=flat-square" /> <img src="https://img.shields.io/badge/SMTP-3E2723?style=flat-square" />
 
 </td>
 <td width="50%" valign="top">
@@ -150,7 +150,7 @@ Automated weekly management email that scores every region, area and salesperson
 
 Turns Chittagong Port vessel line-up PDFs into a daily business-intelligence report.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/PyPDF2-B30B00?style=flat-square" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3E2723?style=flat-square&logo=python&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Pandas-C68B59?style=flat-square&logo=pandas&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/PyPDF2-4E342E?style=flat-square" /> <img src="https://img.shields.io/badge/LangChain-C68B59?style=flat-square&logo=langchain&logoColor=FFF8F0" />
 
 </td>
 </tr>
@@ -162,7 +162,7 @@ Turns Chittagong Port vessel line-up PDFs into a daily business-intelligence rep
 
 Daily geopolitical and market-impact briefing for group leadership.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/DeepSeek%20LLM-4D6BFE?style=flat-square" /> <img src="https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3E2723?style=flat-square&logo=python&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/DeepSeek%20LLM-8B5E3C?style=flat-square" /> <img src="https://img.shields.io/badge/Google%20Apps%20Script-A47551?style=flat-square&logo=googleappsscript&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Docker-3E2723?style=flat-square&logo=docker&logoColor=FFF8F0" />
 
 </td>
 <td width="50%" valign="top">
@@ -172,7 +172,7 @@ Daily geopolitical and market-impact briefing for group leadership.
 
 Marketing activity, seminar, asset and budget management for A1 Polymer and sister companies.
 
-<img src="https://img.shields.io/badge/PHP%208-777BB4?style=flat-square&logo=php&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Excel%20import-217346?style=flat-square" />
+<img src="https://img.shields.io/badge/PHP%208-6F4E37?style=flat-square&logo=php&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/MySQL-3E2723?style=flat-square&logo=mysql&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Docker-3E2723?style=flat-square&logo=docker&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Excel%20import-6F4E37?style=flat-square" />
 
 </td>
 </tr>
@@ -189,7 +189,7 @@ Marketing activity, seminar, asset and budget management for A1 Polymer and sist
 
 Real-time computer-vision analytics on live store cameras for a major retail chain.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/YOLOv8%20/%20TensorRT-111F68?style=flat-square" /> <img src="https://img.shields.io/badge/ByteTrack-FF6F00?style=flat-square" /> <img src="https://img.shields.io/badge/InsightFace-E91E63?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-3E2723?style=flat-square&logo=python&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/YOLOv8%20/%20TensorRT-C68B59?style=flat-square" /> <img src="https://img.shields.io/badge/ByteTrack-C68B59?style=flat-square" /> <img src="https://img.shields.io/badge/InsightFace-4E342E?style=flat-square" />
 
 </td>
 <td width="50%" valign="top">
@@ -199,7 +199,7 @@ Real-time computer-vision analytics on live store cameras for a major retail cha
 
 Telegram-controlled door access with hardware integration, video alerts and audit logging.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/Telegram%20Bot%20API-26A5E4?style=flat-square&logo=telegram&logoColor=white" /> <img src="https://img.shields.io/badge/ZKTeco%20access%20control-0052CC?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-3E2723?style=flat-square&logo=python&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/FastAPI-A47551?style=flat-square&logo=fastapi&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Telegram%20Bot%20API-3E2723?style=flat-square&logo=telegram&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/ZKTeco%20access%20control-8B5E3C?style=flat-square" />
 
 </td>
 </tr>
@@ -211,7 +211,7 @@ Telegram-controlled door access with hardware integration, video alerts and audi
 
 Verifies that an employee's photo matches the face on their national ID card.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" /> <img src="https://img.shields.io/badge/Face%20detection-E91E63?style=flat-square" /> <img src="https://img.shields.io/badge/Face%20embeddings-9B59B6?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-3E2723?style=flat-square&logo=python&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/OpenCV-8B5E3C?style=flat-square&logo=opencv&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Face%20detection-6F4E37?style=flat-square" /> <img src="https://img.shields.io/badge/Face%20embeddings-4E342E?style=flat-square" />
 
 </td>
 <td width="50%" valign="top">
@@ -221,7 +221,7 @@ Verifies that an employee's photo matches the face on their national ID card.
 
 Autonomous assistant for scheduling, real-time questions and system automation.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" /> <img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-3E2723?style=flat-square&logo=python&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Claude-6F4E37?style=flat-square&logo=anthropic&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/n8n-3E2723?style=flat-square&logo=n8n&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/REST%20APIs-C68B59?style=flat-square" />
 
 </td>
 </tr>
@@ -233,7 +233,7 @@ Autonomous assistant for scheduling, real-time questions and system automation.
 
 Enterprise AI agents for supply-chain ordering and resort reservations.
 
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/Generative%20AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" /> <img src="https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white" />
+<img src="https://img.shields.io/badge/n8n-3E2723?style=flat-square&logo=n8n&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/LangChain-C68B59?style=flat-square&logo=langchain&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Generative%20AI-A47551?style=flat-square&logo=googlegemini&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Zapier-4E342E?style=flat-square&logo=zapier&logoColor=FFF8F0" />
 
 </td>
 <td width="50%" valign="top">
@@ -243,7 +243,7 @@ Enterprise AI agents for supply-chain ordering and resort reservations.
 
 Automated WhatsApp messaging and AI replies driven by Google Sheets.
 
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/WhatsApp%20Business%20API-25D366?style=flat-square&logo=whatsapp&logoColor=white" /> <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" />
+<img src="https://img.shields.io/badge/n8n-3E2723?style=flat-square&logo=n8n&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/OpenAI-3E2723?style=flat-square&logo=openai&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/WhatsApp%20Business%20API-6F4E37?style=flat-square&logo=whatsapp&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Google%20Sheets-8B5E3C?style=flat-square&logo=googlesheets&logoColor=FFF8F0" />
 
 </td>
 </tr>
@@ -260,7 +260,7 @@ Automated WhatsApp messaging and AI replies driven by Google Sheets.
 
 Undergraduate thesis comparing and improving clustering methods for large datasets.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/Big%20data-FF6B6B?style=flat-square" /> <img src="https://img.shields.io/badge/Ensemble%20clustering-00B894?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-3E2723?style=flat-square&logo=python&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/scikit--learn-A47551?style=flat-square&logo=scikitlearn&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Big%20data-6F4E37?style=flat-square" /> <img src="https://img.shields.io/badge/Ensemble%20clustering-C68B59?style=flat-square" />
 
 </td>
 <td width="50%" valign="top">
@@ -270,7 +270,7 @@ Undergraduate thesis comparing and improving clustering methods for large datase
 
 Research pipeline for early anemia detection. Published at IEEE QPAIN 2025 and IEEE ICCCNT 2025.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square" /> <img src="https://img.shields.io/badge/SMOTE-8E44AD?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-3E2723?style=flat-square&logo=python&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/scikit--learn-A47551?style=flat-square&logo=scikitlearn&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/XGBoost-3E2723?style=flat-square" /> <img src="https://img.shields.io/badge/SMOTE-6F4E37?style=flat-square" />
 
 </td>
 </tr>
@@ -282,7 +282,7 @@ Research pipeline for early anemia detection. Published at IEEE QPAIN 2025 and I
 
 Ensemble and explainable-AI prediction of prostate cancer. Published at RAAICON 2025.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/Ensemble%20learning-00B894?style=flat-square" /> <img src="https://img.shields.io/badge/SHAP-FF0051?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-3E2723?style=flat-square&logo=python&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/scikit--learn-A47551?style=flat-square&logo=scikitlearn&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Ensemble%20learning-C68B59?style=flat-square" /> <img src="https://img.shields.io/badge/SHAP-3E2723?style=flat-square" />
 
 </td>
 <td width="50%" valign="top">
@@ -292,7 +292,7 @@ Ensemble and explainable-AI prediction of prostate cancer. Published at RAAICON 
 
 Stochastic deep-learning model for imbalanced panic-disorder detection.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Deep%20learning-FF6F00?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/Attention-6C5CE7?style=flat-square" /> <img src="https://img.shields.io/badge/Cost--sensitive%20learning-E17055?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-3E2723?style=flat-square&logo=python&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Deep%20learning-6F4E37?style=flat-square&logo=pytorch&logoColor=FFF8F0" /> <img src="https://img.shields.io/badge/Attention-6F4E37?style=flat-square" /> <img src="https://img.shields.io/badge/Cost--sensitive%20learning-A47551?style=flat-square" />
 
 </td>
 </tr>
@@ -310,18 +310,18 @@ Stochastic deep-learning model for imbalanced panic-disorder detection.
 
 | # | Paper | Venue |
 |:-:|---|---|
-| 1 | Early Detection of Anemia Using Ensemble ML Algorithms with Data Balancing | <img src="https://img.shields.io/badge/IEEE%20QPAIN%202025-00629B?style=flat-square&logo=ieee&logoColor=white" /> |
-| 2 | Enhancing Anemia Diagnosis with Ensemble Learning: Addressing Class Imbalance | <img src="https://img.shields.io/badge/IEEE%20ICCCNT%202025-00629B?style=flat-square&logo=ieee&logoColor=white" /> |
-| 3 | Random Forest with Z-score in Supervised ML | <img src="https://img.shields.io/badge/ISDS%202025%20%C2%B7%20Springer%20CCIS-EB1C24?style=flat-square&logo=springer&logoColor=white" /> |
+| 1 | Early Detection of Anemia Using Ensemble ML Algorithms with Data Balancing | <img src="https://img.shields.io/badge/IEEE%20QPAIN%202025-A47551?style=flat-square&logo=ieee&logoColor=FFF8F0" /> |
+| 2 | Enhancing Anemia Diagnosis with Ensemble Learning: Addressing Class Imbalance | <img src="https://img.shields.io/badge/IEEE%20ICCCNT%202025-8B5E3C?style=flat-square&logo=ieee&logoColor=FFF8F0" /> |
+| 3 | Random Forest with Z-score in Supervised ML | <img src="https://img.shields.io/badge/ISDS%202025%20%C2%B7%20Springer%20CCIS-4E342E?style=flat-square&logo=springer&logoColor=FFF8F0" /> |
 | 4 | Prostate Cancer Prediction Using Ensemble and XAI Methods | <img src="https://img.shields.io/badge/RAAICON%202025-3E2723?style=flat-square" /> |
-| 5 | Scalable K-Nearest Neighbors Classification for Mining Big Data | <img src="https://img.shields.io/badge/IEEE%20ICCIT%202025-00629B?style=flat-square&logo=ieee&logoColor=white" /> |
+| 5 | Scalable K-Nearest Neighbors Classification for Mining Big Data | <img src="https://img.shields.io/badge/IEEE%20ICCIT%202025-8B5E3C?style=flat-square&logo=ieee&logoColor=FFF8F0" /> |
 
 ## 🏅 Certifications & Achievements
 
 <p>
-  <img src="https://img.shields.io/badge/Google%20Cloud%20%C2%B7%20Generative%20AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20Cloud%20%C2%B7%20LLMs-34A853?style=for-the-badge&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20Cloud%20%C2%B7%20Vertex%20AI-EA4335?style=for-the-badge&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Cloud%20%C2%B7%20Generative%20AI-C68B59?style=for-the-badge&logo=googlecloud&logoColor=FFF8F0" />
+  <img src="https://img.shields.io/badge/Google%20Cloud%20%C2%B7%20LLMs-8B5E3C?style=for-the-badge&logo=googlecloud&logoColor=FFF8F0" />
+  <img src="https://img.shields.io/badge/Google%20Cloud%20%C2%B7%20Vertex%20AI-C68B59?style=for-the-badge&logo=googlecloud&logoColor=FFF8F0" />
 </p>
 
 - 🏆 **5 peer-reviewed publications** as an undergraduate
