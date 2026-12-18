@@ -288,7 +288,7 @@ Stochastic deep-learning model for imbalanced panic-disorder detection.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lizarahmanagi&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&border_radius=10" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lizarahmanagi&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lizarahmanagi&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" />
 </p>
 <p align="center">
