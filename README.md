@@ -4,14 +4,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lizarahmanagi"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=AI%20Engineer%20%40%20Anwar%20Group%20of%20Industries;LLM%20Agents%20%C2%B7%20n8n%20%C2%B7%20AI%20Automation;Computer%20Vision%20%C2%B7%20People%20Counting%20%C2%B7%20Face%20Recognition;5%20IEEE%20/%20Springer%20Publications;B.Sc.%20CSE%20%C2%B7%20Southeast%20University%20%C2%B7%20CGPA%203.91" alt="Typing intro" /></a>
+  <a href="https://github.com/lizarahmanagi"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=AI%20Engineer%20%40%20Anwar%20Group%20of%20Industries;LLM%20Agents%20%C2%B7%20n8n%20%C2%B7%20AI%20Automation;Computer%20Vision%20%C2%B7%20People%20Counting%20%C2%B7%20Face%20Recognition;5%20IEEE%20/%20Springer%20Publications;B.Sc.%20CSE%20%C2%B7%20Southeast%20University" alt="Typing intro" /></a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=lizarahmanagi&label=Profile%20views&color=0e75b6&style=flat-square" />
   <a href="https://github.com/lizarahmanagi/projects"><img src="https://img.shields.io/badge/Projects-37-0A66C2?style=flat-square&logo=github&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Publications-5%20IEEE%20/%20Springer-00629B?style=flat-square&logo=ieee&logoColor=white" />
-  <img src="https://img.shields.io/badge/CGPA-3.91%20/%204.00-2ea043?style=flat-square&logo=googlescholar&logoColor=white" />
   <img src="https://img.shields.io/badge/Dhaka-Bangladesh-006A4E?style=flat-square" />
 </p>
 
@@ -25,7 +24,7 @@
 
 - 💼 **AI Engineer** at **Anwar Group of Industries**, building AI automation, BI platforms and LLM-powered reporting
 - 🤖 Ex-**AI Intern @ Upstra Communications**: people counting, face matching, smart door security and n8n agents
-- 🎓 **B.Sc. CSE, Southeast University** (CGPA 3.91). Thesis: *clustering algorithms on big data*
+- 🎓 **B.Sc. CSE, Southeast University**. Thesis: *clustering algorithms on big data*
 - 📄 **5 peer-reviewed papers** on ensemble learning and explainable AI in healthcare
 - 🇧🇩 Built **Bangladesh's first auto-rickshaw & van dataset** for computer vision
 - 🌱 Currently: Panic-Net and Hybrid CNL-UNet research
@@ -69,7 +68,7 @@ class Liza:
 |:-:|---|---|---|
 | 💼 | **AI Engineer** · Anwar Group of Industries | Aug 2026 – Present | BI decision platforms, LLM intelligence briefings, inventory & marketing systems, report automation |
 | 🤖 | **AI Intern** · Upstra Communications | Jan – Aug 2026 | Retail people counting (YOLO + TensorRT), smart door lock, face matching, n8n / LLM agents |
-| 🎓 | **B.Sc. CSE** · Southeast University | 2022 – 2026 | CGPA 3.91 · 5 publications · thesis on big-data clustering |
+| 🎓 | **B.Sc. CSE** · Southeast University | 2022 – 2026 | 5 publications · thesis on big-data clustering |
 
 ## 🚀 Featured Work: Anwar Group
 
