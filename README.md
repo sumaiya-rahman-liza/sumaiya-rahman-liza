@@ -34,7 +34,7 @@
 - **[Retail People Counting & Queue Analytics](https://github.com/lizarahmanagi/projects/blob/main/projects/retail-people-counting/README.md)**: Real-time computer-vision analytics on live store cameras for a major retail chain.
 - **[WhatsApp AI Agent (n8n)](https://github.com/lizarahmanagi/projects/blob/main/projects/whatsapp-ai-agent/README.md)**: Automated WhatsApp messaging and AI replies driven by Google Sheets.
 - **[AI Camera & Face-Recognition NVR Planning](https://github.com/lizarahmanagi/projects/blob/main/projects/ai-camera-face-recognition-planning/README.md)**: Hardware design and costing for AI entry/exit monitoring.
-- **[Face Matching — Employee Photo ↔ National ID Verification](https://github.com/lizarahmanagi/projects/blob/main/projects/face-matching/README.md)**: Verifies that an employee's photo matches the face on their national ID card.
+- **[Jarvis — Personal AI Assistant](https://github.com/lizarahmanagi/projects/blob/main/projects/jarvis-personal-assistant/README.md)**: Autonomous assistant for scheduling, real-time questions and system automation.
 
 ### 📄 Research
 - **[B.Sc. Thesis — Evaluating Clustering Algorithms on Big Data](https://github.com/lizarahmanagi/projects/blob/main/projects/big-data-clustering-thesis/README.md)**: Undergraduate thesis comparing and improving clustering methods for large datasets.
